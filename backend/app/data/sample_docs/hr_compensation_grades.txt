@@ -1,0 +1,51 @@
+TechNova Solutions Pvt. Ltd.
+Compensation Structure and Grade Framework
+Version 2.7 | Effective: April 2026 | Owner: People Team (HR) | Classification: Confidential - HR Only
+
+1. GRADE STRUCTURE
+TechNova uses six grades, L1 to L6. Annual base salary bands for India (in rupees, lakhs per annum):
+- L1 Associate: 4 to 7 LPA
+- L2 Executive / Engineer I: 7 to 12 LPA
+- L3 Senior Executive / Senior Engineer: 12 to 20 LPA
+- L4 Lead / Staff Engineer: 20 to 32 LPA
+- L5 Manager: 28 to 45 LPA
+- L6 Director: 45 to 70 LPA
+Bands intentionally overlap so strong performers can earn more than entry pay of the next grade.
+Singapore and US bands are maintained separately by the People Team using local market data.
+
+2. PAY MIX
+Corporate and engineering roles: 90 percent fixed base salary plus a 10 percent target variable component.
+Sales roles: 70 percent fixed and 30 percent variable on-target commission, governed by the Sales Commission Plan.
+
+3. PERFORMANCE RATINGS
+The annual appraisal cycle runs in April, with a mid-year check-in during October.
+Ratings scale: 5 Outstanding, 4 Exceeds Expectations, 3 Meets Expectations, 2 Below Expectations, 1 Unsatisfactory.
+Rating 2 triggers an improvement discussion and may lead to a Performance Improvement Plan (PIP). Rating 1 leads to a PIP or exit process.
+
+4. ANNUAL INCREMENTS
+Increment guidelines by rating, applied to base salary from April 1:
+- Rating 5: 15 to 20 percent
+- Rating 4: 10 to 14 percent
+- Rating 3: 6 to 9 percent
+- Rating 2: 0 to 4 percent
+- Rating 1: no increment
+The company-wide increment budget pool is approximately 9 percent of the salary base.
+
+5. ANNUAL PERFORMANCE BONUS
+The target bonus is 10 percent of annual base salary for eligible non-sales roles.
+The bonus multiplier depends on the annual rating: 1.5x for rating 5, 1.2x for rating 4, 1.0x for rating 3, and no bonus for ratings 2 and 1.
+The bonus is paid with the June payroll after the appraisal cycle closes.
+
+6. EMPLOYEE STOCK OPTIONS (ESOP)
+Employees at grade L4 and above are eligible for ESOP grants.
+Options vest over 4 years with a 1-year cliff: 25 percent after the first year, then 25 percent per year.
+Grant sizes are approved by the CFO and the Board compensation committee.
+
+7. PROMOTIONS
+Promotions happen only in the April cycle.
+Eligibility requires at least 12 months in the current grade and a most recent rating of 4 or higher.
+Promotions to L5 and above additionally require a panel review with the department Vice President.
+
+8. CONFIDENTIALITY
+Salary bands, individual salaries, ratings, and bonus data are Restricted information.
+Access is limited to the People Team, Finance payroll staff, and the leadership team. Managers see data only for their own reporting line.

@@ -1,0 +1,54 @@
+TechNova Solutions Pvt. Ltd.
+Company Overview and Fact Sheet
+Version 3.2 | Effective: April 2026 | Owner: Office of the CEO | Classification: Internal
+
+1. WHO WE ARE
+TechNova Solutions Pvt. Ltd. is a business software (SaaS) company founded in 2016 and headquartered in Pune, India.
+We build customer support and workflow software used by more than 1,800 companies in over 40 countries.
+The company crossed 35 million US dollars in annual recurring revenue (ARR) in fiscal year 2025-26.
+TechNova employs approximately 450 people: about 220 in Engineering, 90 in Sales and Marketing, 60 in Customer Support, and 80 in corporate functions such as HR, Finance, and IT.
+
+2. OUR PRODUCTS
+- NovaDesk: our flagship helpdesk and customer support platform. Teams use it to manage support tickets across email, chat, and phone.
+- NovaFlow: a workflow automation add-on that lets teams build no-code automation rules on top of NovaDesk.
+- NovaAnalytics: a reporting and analytics add-on that provides dashboards, SLA reports, and customer satisfaction trends.
+
+3. COMPANY TIMELINE
+- 2016: Company founded in Pune by Priya Raman and Daniel Kim.
+- 2018: NovaDesk version 1.0 launched.
+- 2020: Bengaluru engineering office opened.
+- 2021: Series B funding of 40 million US dollars raised.
+- 2023: Singapore office opened to serve APAC customers.
+- 2024: Austin, Texas office opened to serve North American customers.
+- 2025: NovaAnalytics launched.
+
+4. OFFICES
+- Pune (Headquarters): Tower B, Skyline Business Park, Baner, Pune, Maharashtra.
+- Bengaluru: 4th Floor, Indigo Tech Park, Koramangala, Bengaluru, Karnataka.
+- Singapore: Level 12, Marina Gateway, 21 Harbour Drive, Singapore.
+- Austin: Suite 500, Lakeshore Commons, Austin, Texas, USA.
+
+5. LEADERSHIP TEAM
+- Chief Executive Officer (CEO): Priya Raman
+- Chief Technology Officer (CTO): Daniel Kim
+- Chief Financial Officer (CFO): Amit Shah
+- Vice President of Sales: Elena Garcia
+- Vice President of Engineering: Rohan Iyer
+- Vice President of People (HR): Sarah Mathews
+
+6. COMPANY VALUES
+- Customer First: we make decisions starting from customer impact.
+- Own the Outcome: every employee is responsible for results, not just tasks.
+- Default to Transparency: information is shared openly inside the company unless there is a clear reason not to.
+- Ship and Learn: we release improvements in small steps and learn from real usage.
+
+7. FISCAL YEAR AND PLANNING
+The company fiscal year runs from April 1 to March 31.
+Company goals are set as annual OKRs (Objectives and Key Results), reviewed every quarter.
+The annual company kickoff event is held in the first week of April in Pune.
+
+8. IMPORTANT INTERNAL CONTACTS
+- HR questions, leave, and benefits: HR Portal (hr-portal.technova.example) or hr@technova.example
+- IT support and equipment: it-help@technova.example
+- Security incidents and phishing reports: security@technova.example
+- Facilities and office access: facilities@technova.example

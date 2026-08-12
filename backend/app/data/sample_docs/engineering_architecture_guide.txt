@@ -1,0 +1,44 @@
+TechNova Solutions Pvt. Ltd.
+Engineering Architecture and Standards Guide
+Version 4.5 | Effective: April 2026 | Owner: Architecture Council (VP Engineering) | Classification: Internal - Engineering
+
+1. TECHNOLOGY STACK
+- Frontend: Next.js with TypeScript.
+- Backend: FastAPI on Python 3.12 for product services; Go for high-throughput event services.
+- Databases: PostgreSQL 16 as the primary datastore; Redis for caching; Kafka for event streaming.
+- Object storage: Amazon S3.
+- Infrastructure: AWS. Primary region ap-south-1 (Mumbai); disaster recovery region ap-southeast-1 (Singapore).
+- Orchestration: Kubernetes on EKS. All infrastructure is managed with Terraform; manual console changes in production are forbidden.
+
+2. API STANDARDS
+All backend services expose REST APIs with versioned routes (for example /api/v1).
+Every service must publish an OpenAPI specification.
+Breaking changes require a new API version and a 6-month deprecation window for the old version.
+Error responses use a standard JSON envelope with a machine-readable error code and a human-readable message.
+
+3. PRODUCTION READINESS REQUIREMENTS
+Production services must include structured logging, health checks, and audit trails for sensitive actions.
+- Logging: structured JSON logs with a request ID on every log line.
+- Health: every service exposes /health (liveness) and /ready (readiness) endpoints.
+- Metrics: exported to Prometheus and visualized in Grafana; every service has a dashboard and alert rules.
+- Tracing: distributed tracing through OpenTelemetry is mandatory for services in the request path.
+
+4. DESIGN PROPOSALS (RFC PROCESS)
+Engineering design proposals are required for new services, new data stores, and major changes to existing systems.
+Proposals should document scaling assumptions and rollback plans before release.
+The Architecture Council reviews open proposals every week; approval by two council members is required to start implementation.
+
+5. CODE AND REVIEW STANDARDS
+Development follows trunk-based development with short-lived feature branches.
+Every pull request needs a minimum of 2 approvals before merge; direct pushes to the main branch are blocked.
+New code must have at least 80 percent unit test coverage; the CI pipeline fails below this threshold.
+Commit messages follow the Conventional Commits format.
+
+6. SECRETS AND CONFIGURATION
+Secrets live in AWS Secrets Manager and are injected at deploy time; secrets must never be committed to a repository.
+Configuration is provided through environment variables, with a documented .env.example file in every service repository.
+
+7. DATA PROTECTION
+Customer data is classified as Restricted under the IT Security Policy.
+Databases containing customer data are encrypted at rest, and access is restricted to service accounts plus an audited break-glass role.
+Production data must never be copied to developer laptops; the masked staging dataset must be used instead.

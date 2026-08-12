@@ -1,0 +1,4 @@
+All backend services should expose REST APIs with versioned routes.
+Production services must include structured logging, health checks, and audit trails for sensitive actions.
+Engineering design proposals should document scaling assumptions and rollback plans before release.
+

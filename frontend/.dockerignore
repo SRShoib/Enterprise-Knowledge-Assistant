@@ -1,0 +1,19 @@
+node_modules
+.next
+out
+build
+
+# Secrets / local env (API URL is injected via build arg instead)
+.env
+.env.*
+!.env.example
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.git
+.gitignore
+Dockerfile
+.dockerignore
+*.md

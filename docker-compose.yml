@@ -1,0 +1,72 @@
+# Production-style stack: builds real images from the Dockerfiles and runs
+# database + backend + frontend together with persistence and healthchecks.
+#
+# First-time setup:
+#   1. cd backend && copy .env.example .env   (then fill in real secrets)
+#   2. docker compose build
+#   3. docker compose up -d
+#   4. docker compose run --rm backend python -m app.data.seed_data
+#
+# Override any default below by exporting the variable or putting it in a
+# .env file next to this compose file (e.g. NEXT_PUBLIC_API_BASE_URL=...).
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: eka-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-eka_db}
+      POSTGRES_USER: ${POSTGRES_USER:-eka_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-eka_password}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-eka_user} -d ${POSTGRES_DB:-eka_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+    container_name: eka-backend
+    env_file:
+      - ./backend/.env
+    environment:
+      # Inside the compose network the DB host is "postgres", not localhost.
+      # This overrides whatever DATABASE_URL is in backend/.env.
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-eka_user}:${POSTGRES_PASSWORD:-eka_password}@postgres:5432/${POSTGRES_DB:-eka_db}
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:3000}
+    volumes:
+      # Keep uploaded files outside the container so they survive redeploys
+      - backend_uploads:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/health').getcode()==200 else 1)\""]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Baked into the JS bundle at build time — point it at the public
+        # backend URL when deploying for real (e.g. https://api.yourdomain.com/api/v1).
+        NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:-http://localhost:8000/api/v1}
+    container_name: eka-frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  backend_uploads:

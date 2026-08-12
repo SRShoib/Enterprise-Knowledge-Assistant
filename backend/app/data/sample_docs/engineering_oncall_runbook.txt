@@ -1,0 +1,44 @@
+TechNova Solutions Pvt. Ltd.
+DevOps, Release, and On-Call Runbook
+Version 5.2 | Effective: April 2026 | Owner: Platform Team (VP Engineering) | Classification: Internal - Engineering
+
+1. ENVIRONMENTS
+There are three environments: dev, staging, and production.
+Staging is refreshed weekly with a data-masked copy of production data.
+Feature testing happens in dev; release candidates are verified in staging before production.
+
+2. CI/CD PIPELINE
+CI runs on GitHub Actions. Every pull request runs lint, unit tests, and build checks, and must finish in under 15 minutes.
+Merging to the main branch automatically deploys to staging.
+Production releases go out on a weekly release train: every Wednesday at 2:00 PM IST.
+A release freeze applies during the last week of each quarter; only critical fixes ship during a freeze.
+
+3. HOTFIXES
+A hotfix can be released at any time with two approvals, at least one from a senior engineer (grade L4 or above), plus a linked incident or bug ticket.
+Hotfixes follow the same pipeline but skip the weekly train schedule.
+
+4. DEPLOYMENTS AND ROLLBACK
+Deployments are blue-green: the new version is started alongside the old one, and traffic switches only after health checks pass.
+Rollback is one click and restores the previous version within minutes.
+Database migrations must stay backward compatible for at least one release, so a rollback never breaks the schema.
+
+5. ON-CALL ROTATION
+Each product area has a weekly on-call rotation with a primary and a secondary engineer, switching every Monday at 10:00 AM IST.
+On-call engineers receive an allowance of 8,000 rupees per week.
+Paging and escalation run through the incident management tool; the secondary is paged if the primary does not acknowledge within the SLA.
+
+6. INCIDENT SEVERITY LEVELS
+- SEV1 - Critical: full outage or risk of data loss. Acknowledge within 15 minutes, open a war room immediately, and update the public status page every 60 minutes until resolved.
+- SEV2 - Major: a core feature is degraded for many customers. Acknowledge within 30 minutes.
+- SEV3 - Minor: a limited issue with a workaround. Acknowledge within 4 business hours.
+- SEV4 - Cosmetic: trivial issue. Goes to the normal backlog.
+Customer Support can raise the severity of an incident if customer impact grows.
+
+7. POSTMORTEMS
+Every SEV1 and SEV2 incident requires a written postmortem within 5 business days.
+Postmortems are blameless: they focus on system and process causes, never on individual fault.
+Each postmortem must list action items with named owners and due dates, tracked to completion.
+
+8. SERVICE LEVEL OBJECTIVE
+The availability target for NovaDesk production is 99.9 percent per month, which allows roughly 43 minutes of downtime in a month.
+This target backs the uptime commitment offered to Enterprise plan customers.

@@ -1,0 +1,43 @@
+TechNova Solutions Pvt. Ltd.
+Customer FAQ and Objection Handling Guide
+Version 4.2 | Effective: April 2026 | Owner: Revenue Enablement (VP Sales) | Classification: Internal - Sales
+
+1. SUPPORT LEVELS BY PLAN (SAFE TO SHARE WITH CUSTOMERS)
+- Starter: email support with response within 24 business hours.
+- Growth: email and in-app chat support with response within 8 business hours.
+- Enterprise: 24x7 support for critical (P1) issues with a 1-hour response commitment, a dedicated Customer Success Manager, and a 99.9 percent monthly uptime SLA.
+Enterprise SLA credits: 5 percent of the monthly fee for every 0.1 percent below the uptime commitment, capped at 30 percent of the monthly fee.
+
+2. SECURITY AND COMPLIANCE ANSWERS
+TechNova holds SOC 2 Type II and ISO 27001 certifications; report summaries are available under NDA.
+A GDPR Data Processing Agreement (DPA) is available for all paid plans.
+Customers can choose data residency in India, Singapore, or the United States (Enterprise plan).
+Customer data is encrypted in transit and at rest.
+
+3. MIGRATION QUESTIONS
+Self-serve CSV importers cover tickets, contacts, and knowledge base articles from common legacy helpdesk exports.
+Free assisted migration is included for deals with 25 or more agents; smaller accounts can buy a migration package through Solutions Engineering.
+Typical assisted migration takes 2 to 3 weeks.
+
+4. COMMON OBJECTIONS AND RESPONSES
+Objection: "The price is too high."
+Response: position the annual plan (2 months free), and share the ROI story - NovaDesk customers report an average 32 percent ticket deflection after enabling the self-service knowledge base, which usually pays for the license.
+
+Objection: "We already use HelpHub." (competitor)
+Response: HelpHub has a cheaper entry price but no built-in workflow automation; automation is an add-on partner product. With NovaFlow included, total cost is usually comparable with far less integration effort.
+
+Objection: "DeskPrime has better analytics." (competitor)
+Response: acknowledge DeskPrime's analytics strength, then position NovaAnalytics at 499 dollars flat per month - DeskPrime prices analytics per seat, which typically costs about twice as much at 50 plus agents.
+
+Objection: "We need to think about it."
+Response: agree on a concrete next step before ending the call - a dated follow-up meeting, a trial extension, or an intro to the decision maker.
+
+5. WHAT SALES MUST NEVER PROMISE
+Never promise a feature that is on the roadmap but not released; roadmap items may move.
+Never promise uptime above the contractual 99.9 percent or custom SLAs without Deal Desk approval.
+Never share another customer's name as a reference without written consent recorded in the CRM.
+
+6. ESCALATION PATHS
+An unhappy customer must be escalated to the Customer Success Manager within 1 business day.
+If a customer signals churn risk, notify the VP of Sales immediately and log a churn-risk flag in the CRM.
+Product feature requests are logged in the CRM and reviewed monthly by Product Management.

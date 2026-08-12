@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets — never bake into the image (passed at runtime instead)
+.env
+.env.*
+!.env.example
+
+# Uploaded files belong in a volume, not the image
+uploads/*
+!uploads/.gitkeep
+
+# VCS / tooling / docs
+.git/
+.gitignore
+Dockerfile
+.dockerignore
+*.md

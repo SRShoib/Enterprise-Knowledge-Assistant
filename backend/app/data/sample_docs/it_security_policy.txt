@@ -1,0 +1,45 @@
+TechNova Solutions Pvt. Ltd.
+IT and Information Security Policy
+Version 6.3 | Effective: April 2026 | Owner: Security Team (CTO Office) | Classification: Internal
+
+1. ACCOUNTS AND PASSWORDS
+All company applications must be accessed through company single sign-on (SSO).
+Multi-factor authentication (MFA) is mandatory for every employee account.
+Passwords must be at least 14 characters long. The company provides a password manager license to every employee.
+Passwords do not expire on a schedule; they must be changed immediately if there is any suspicion of compromise.
+Sharing passwords or MFA codes with anyone, including colleagues and IT staff, is prohibited.
+
+2. DEVICES
+Company laptops have full-disk encryption and automatic screen lock after 5 minutes; these settings must not be disabled.
+USB mass storage is blocked by default. Exceptions require an IT ticket with manager approval.
+Personal devices may access email and chat only through the company mobile management profile.
+A lost or stolen device must be reported to it-help@technova.example within 4 hours.
+
+3. DATA CLASSIFICATION
+- Public: approved for anyone outside the company (marketing material).
+- Internal: default level for company information; do not share externally without approval.
+- Confidential: business-sensitive data such as roadmaps, contracts, and financial plans; share only on a need-to-know basis.
+- Restricted: customer personal data, payroll data, security credentials; must be encrypted at rest, and every access is logged.
+
+4. ACCEPTABLE USE
+Company data must not be uploaded to personal email, personal cloud storage, or external AI tools unless the tool is approved by the Security Team.
+Software may only be installed from the approved software catalog; other installations need an IT ticket.
+Access to internal administration systems requires the company VPN.
+
+5. PHISHING AND INCIDENT REPORTING
+Suspicious emails must be reported within 1 hour using the Report Phishing button in the mail client, or by forwarding to security@technova.example.
+If you clicked a suspicious link or entered credentials, report it immediately; you will not be punished for reporting quickly.
+Any suspected security incident (data leak, malware, unauthorized access) must be reported to security@technova.example immediately, at any hour.
+
+6. ACCESS CONTROL
+Access follows the least-privilege principle: employees get the minimum access needed for their role.
+Access rights are reviewed every quarter by system owners.
+When an employee changes teams or leaves, their access is updated or revoked on the same day.
+
+7. SECURITY TRAINING
+Every new employee must complete security awareness training within 30 days of joining.
+An annual refresher training and periodic simulated phishing tests are mandatory for all employees.
+
+8. COMPLIANCE
+TechNova maintains SOC 2 Type II and ISO 27001 certifications.
+Violations of this policy may lead to disciplinary action up to termination of employment.

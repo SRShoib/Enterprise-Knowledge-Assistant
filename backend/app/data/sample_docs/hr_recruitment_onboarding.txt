@@ -1,0 +1,42 @@
+TechNova Solutions Pvt. Ltd.
+Recruitment and Onboarding Procedure
+Version 3.1 | Effective: April 2026 | Owner: People Team (HR) | Classification: Confidential - HR Only
+
+1. HIRING STAGES
+Every open position follows this pipeline:
+1) HR screening call (30 minutes) covering experience, notice period, and salary expectation.
+2) Skills assessment: a take-home assignment or live technical screen, depending on the role.
+3) Two functional interview rounds with the team.
+4) Hiring manager round covering role fit and expectations.
+5) HR and culture round covering values, compensation discussion, and background check consent.
+An offer decision must be made within 5 business days of the final round.
+
+2. OFFERS
+Offers are generated only through the recruitment system, using the approved salary bands from the Compensation Structure document.
+Any offer above the band maximum needs written approval from the VP of People and the CFO.
+Candidates must clear a background verification (education, employment, criminal record) through the approved vendor before the joining date.
+
+3. EMPLOYEE REFERRALS
+Referral bonus amounts: 25,000 rupees for grades L1 and L2, and 50,000 rupees for grade L3 and above.
+The bonus is paid after the referred employee completes 90 days at the company.
+Employees in the People Team and hiring managers for the specific role are not eligible for referral bonuses on that role.
+
+4. ONBOARDING CHECKLIST (FIRST 30 DAYS)
+Day 1: laptop and accounts are issued (an IT ticket is created automatically by the HR system), office tour, HR induction session.
+Week 1: a buddy from the same team is assigned; the manager shares a written 30-60-90 day plan.
+Within 30 days: mandatory trainings must be completed - security awareness, POSH (prevention of sexual harassment), and code of conduct.
+The manager holds weekly check-ins during the first month.
+
+5. PROBATION MANAGEMENT
+The probation review discussion is held around day 75 using the probation review form.
+Outcomes: confirm, extend probation (once, by up to 3 months), or exit.
+The confirmation letter is issued by day 90 for successful reviews.
+
+6. INTERNAL MOBILITY
+Employees can apply to internal openings after 12 months in their current role.
+The current manager is informed only after the employee clears the first interview round.
+
+7. EXIT PROCESS
+Resignation is submitted on the HR Portal; notice period is 60 days for confirmed employees and 15 days during probation.
+An exit interview is conducted by HR in the employee's final week.
+IT access is revoked on the last working day, and the full and final settlement is completed within 45 days.

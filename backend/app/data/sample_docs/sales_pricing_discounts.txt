@@ -1,0 +1,45 @@
+TechNova Solutions Pvt. Ltd.
+Pricing, Discounts, and Commission Guide
+Version 7.0 | Effective: April 2026 (Q1 FY27 pricing sheet) | Owner: Revenue Operations (VP Sales) | Classification: Internal - Sales
+
+1. PRICE LIST (QUARTERLY PRICING SHEET)
+NovaDesk plans, billed per support agent per month:
+- Starter: 29 US dollars per agent per month (minimum 3 agents). For small teams; email ticketing only.
+- Growth: 59 US dollars per agent per month. Adds live chat, automation rules, and standard reports.
+- Enterprise: from 99 US dollars per agent per month, annual contract only, custom terms via Deal Desk. Adds SSO, audit logs, sandbox, and premium support.
+Add-ons:
+- NovaFlow (workflow automation): 19 US dollars per user per month.
+- NovaAnalytics (advanced reporting): 499 US dollars per month per account, flat.
+Annual prepayment gives 2 months free (about 17 percent saving).
+Sales representatives must always quote from the approved quarterly pricing sheet; quotes are valid for 30 days.
+
+2. DISCOUNT APPROVAL LADDER
+- Up to 15 percent: within the sales representative's own authority.
+- Discounts above 15 percent require manager approval and a documented business reason.
+- 15 to 25 percent: Sales Manager approval.
+- 25 to 35 percent: VP of Sales approval.
+- Above 35 percent: Deal Desk approval (CFO and CEO sign-off).
+Discounts apply to list price for year one; renewal discounts above 10 percent always require VP approval.
+Payment terms beyond Net 45 also route to Deal Desk.
+
+3. CRM RULES
+New enterprise opportunities must be added to the CRM within one business day of the first meaningful conversation.
+Pipeline stages: Prospect, Discovery, Demo, Proposal, Negotiation, Closed Won or Closed Lost.
+Every opportunity must have a next step and a close date. Deals with no activity for 30 days are flagged in the weekly forecast review.
+Forecast categories: Commit, Best Case, and Pipeline.
+
+4. COMMISSION PLAN (SUMMARY)
+Base commission is 8 percent of first-year annual contract value (ACV).
+An accelerator of 12 percent applies to ACV booked above 100 percent of the quarterly quota.
+Commission is paid quarterly, in the payroll following quarter close.
+Clawback: if a customer cancels within the first 90 days, the related commission is reversed.
+
+5. TRIALS AND PILOTS
+Prospects get a 14-day free trial with Growth-plan features.
+A sales representative may extend a trial once, by up to 7 days. Longer pilots need Sales Manager approval.
+Enterprise proof-of-concept projects are scoped through the Solutions Engineering team.
+
+6. REFUND POLICY
+Monthly subscriptions are not refundable; customers can cancel before the next billing date.
+Annual subscriptions are refundable pro-rata within the first 60 days of the term.
+Enterprise contracts follow the refund terms written in the signed agreement.

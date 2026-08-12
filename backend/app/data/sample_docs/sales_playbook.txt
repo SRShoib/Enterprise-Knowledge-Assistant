@@ -1,0 +1,4 @@
+Sales representatives should use the approved quarterly pricing sheet before sharing quotes with prospects.
+Discounts above 15 percent require manager approval and a documented business reason.
+New enterprise opportunities should be added to the CRM within one business day.
+

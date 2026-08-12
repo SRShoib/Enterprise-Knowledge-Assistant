@@ -1,0 +1,142 @@
+[
+  {
+    "title": "TechNova Company Overview",
+    "filename": "company_overview.txt",
+    "department": "Corporate",
+    "document_kind": "reference",
+    "source_label": "CEO Office",
+    "allowed_roles": ["Admin", "HR", "Engineer", "Sales"],
+    "tags": ["company", "products", "offices", "leadership"],
+    "summary": "Company profile of TechNova Solutions: products, timeline, offices, leadership, values, and key internal contacts."
+  },
+  {
+    "title": "Employee Handbook FY27",
+    "filename": "employee_handbook.txt",
+    "department": "HR",
+    "document_kind": "handbook",
+    "source_label": "HR Shared Drive",
+    "allowed_roles": ["Admin", "HR", "Engineer", "Sales"],
+    "tags": ["handbook", "working-hours", "hybrid", "holidays", "conduct"],
+    "summary": "Everyday rules for all employees: working hours, hybrid model, probation, notice period, payroll, holidays, and code of conduct."
+  },
+  {
+    "title": "Leave and Benefits Policy FY27",
+    "filename": "leave_and_benefits_policy.txt",
+    "department": "HR",
+    "document_kind": "policy",
+    "source_label": "HR Shared Drive",
+    "allowed_roles": ["Admin", "HR", "Engineer", "Sales"],
+    "tags": ["leave", "benefits", "insurance", "wellness"],
+    "summary": "All leave types and rules plus medical insurance, OPD allowance, and wellness benefits for every employee."
+  },
+  {
+    "title": "IT and Information Security Policy",
+    "filename": "it_security_policy.txt",
+    "department": "IT",
+    "document_kind": "policy",
+    "source_label": "Security Team",
+    "allowed_roles": ["Admin", "HR", "Engineer", "Sales"],
+    "tags": ["security", "passwords", "phishing", "devices", "data-classification"],
+    "summary": "Security rules for all staff: MFA, passwords, devices, data classes, phishing reporting, and incident contacts."
+  },
+  {
+    "title": "Travel and Expense Policy",
+    "filename": "travel_expense_policy.txt",
+    "department": "Finance",
+    "document_kind": "policy",
+    "source_label": "Finance Team",
+    "allowed_roles": ["Admin", "HR", "Engineer", "Sales"],
+    "tags": ["travel", "expenses", "per-diem", "reimbursement"],
+    "summary": "Booking rules, flight and hotel caps, per diem rates, mileage, and expense claim timelines."
+  },
+  {
+    "title": "Compensation Structure and Grades",
+    "filename": "hr_compensation_grades.txt",
+    "department": "HR",
+    "document_kind": "reference",
+    "source_label": "People Team - Restricted",
+    "allowed_roles": ["Admin", "HR"],
+    "tags": ["salary-bands", "grades", "appraisal", "bonus", "esop"],
+    "summary": "Confidential grade framework: salary bands L1-L6, ratings, increments, bonus multipliers, ESOP, and promotion rules."
+  },
+  {
+    "title": "Recruitment and Onboarding Procedure",
+    "filename": "hr_recruitment_onboarding.txt",
+    "department": "HR",
+    "document_kind": "procedure",
+    "source_label": "People Team - Restricted",
+    "allowed_roles": ["Admin", "HR"],
+    "tags": ["hiring", "referral", "onboarding", "probation", "exit"],
+    "summary": "Hiring pipeline, offer rules, referral bonuses, onboarding checklist, probation reviews, and exit process."
+  },
+  {
+    "title": "Engineering Architecture and Standards Guide",
+    "filename": "engineering_architecture_guide.txt",
+    "department": "Engineering",
+    "document_kind": "reference",
+    "source_label": "Architecture Council",
+    "allowed_roles": ["Admin", "Engineer"],
+    "tags": ["architecture", "standards", "api", "stack", "code-review"],
+    "summary": "Tech stack, API standards, production readiness, RFC process, code review rules, and data protection for engineers."
+  },
+  {
+    "title": "DevOps Release and On-Call Runbook",
+    "filename": "engineering_oncall_runbook.txt",
+    "department": "Engineering",
+    "document_kind": "procedure",
+    "source_label": "Platform Team",
+    "allowed_roles": ["Admin", "Engineer"],
+    "tags": ["ci-cd", "release", "on-call", "incidents", "postmortem"],
+    "summary": "Environments, weekly release train, hotfix rules, on-call rotation, incident severity levels, and postmortems."
+  },
+  {
+    "title": "Pricing Discounts and Commission Guide Q1 FY27",
+    "filename": "sales_pricing_discounts.txt",
+    "department": "Sales",
+    "document_kind": "playbook",
+    "source_label": "Revenue Operations",
+    "allowed_roles": ["Admin", "Sales"],
+    "tags": ["pricing", "discounts", "commission", "crm", "refunds"],
+    "summary": "Plan prices, discount approval ladder, CRM rules, commission plan, trials, and refund policy."
+  },
+  {
+    "title": "Customer FAQ and Objection Handling Guide",
+    "filename": "sales_customer_faq.txt",
+    "department": "Sales",
+    "document_kind": "playbook",
+    "source_label": "Revenue Enablement",
+    "allowed_roles": ["Admin", "Sales"],
+    "tags": ["faq", "objections", "sla", "competitors", "escalation"],
+    "summary": "Support SLAs per plan, security answers, migration help, objection responses, and escalation paths."
+  },
+  {
+    "title": "HR Remote Leave Quick Note",
+    "filename": "hr_policy.txt",
+    "department": "HR",
+    "document_kind": "policy",
+    "source_label": "HR Shared Drive",
+    "allowed_roles": ["Admin", "HR"],
+    "tags": ["leave", "insurance", "remote"],
+    "summary": "Short original sample note on remote employee leave and insurance."
+  },
+  {
+    "title": "Engineering Standards Quick Note",
+    "filename": "engineering_standards.txt",
+    "department": "Engineering",
+    "document_kind": "reference",
+    "source_label": "Architecture Council",
+    "allowed_roles": ["Admin", "Engineer"],
+    "tags": ["standards", "api", "logging"],
+    "summary": "Short original sample note on API, logging, and design proposal standards."
+  },
+  {
+    "title": "Sales Playbook Quick Note",
+    "filename": "sales_playbook.txt",
+    "department": "Sales",
+    "document_kind": "playbook",
+    "source_label": "Revenue Enablement",
+    "allowed_roles": ["Admin", "Sales"],
+    "tags": ["pricing", "discounts", "crm"],
+    "summary": "Short original sample note on pricing sheets, discounts, and CRM hygiene."
+  }
+]
