@@ -14,6 +14,7 @@ import {
   UserRound
 } from "lucide-react";
 
+import { ServerStatusBanner } from "@/components/server-status-banner";
 import { getStoredUser, logout } from "@/lib/auth";
 import type { User } from "@/lib/types";
 
@@ -108,6 +109,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           )}
         </div>
       </header>
+
+      <ServerStatusBanner />
 
       <main>{children}</main>
 

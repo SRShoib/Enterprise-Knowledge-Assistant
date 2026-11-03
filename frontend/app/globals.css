@@ -602,6 +602,107 @@ input[type="checkbox"] {
   color: var(--success);
 }
 
+/* Server wake-up banner (Render free tier cold start) */
+.server-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 16px 0 0;
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(181, 71, 8, 0.28);
+  background: var(--warn-soft);
+  color: var(--warn);
+  box-shadow: var(--shadow-xs);
+  animation: fadeUp 0.35s var(--ease) both;
+}
+
+.server-banner-ready {
+  border-color: rgba(21, 128, 61, 0.28);
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.server-banner-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.server-banner-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.server-banner:not(.server-banner-ready) .server-banner-icon svg {
+  animation: serverIconPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes serverIconPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.88);
+  }
+}
+
+.server-banner-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.server-banner-body span {
+  color: var(--text);
+  opacity: 0.8;
+}
+
+.server-banner-bar {
+  position: relative;
+  height: 4px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(181, 71, 8, 0.15);
+}
+
+.server-banner-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 35%;
+  border-radius: inherit;
+  background: currentColor;
+  animation: serverBarSlide 1.4s ease-in-out infinite;
+}
+
+.server-banner-time {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+@keyframes serverBarSlide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
 /* ── Typography helpers ─────────────────────────────────── */
 .card-title {
   margin: 0 0 6px;
